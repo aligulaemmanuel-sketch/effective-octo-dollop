@@ -1,0 +1,18 @@
+services:
+  - type: web
+    name: emmanuel-asuva-portfolio
+    runtime: node
+    plan: free
+    region: frankfurt
+    buildCommand: npm ci && npm run build
+    startCommand: npm run start
+    healthCheckPath: /
+    envVars:
+      - key: NODE_VERSION
+        value: 22.16.0
+      - key: NEXT_PUBLIC_SITE_URL
+        value: https://emmanuel-asuva-portfolio.onrender.com
+      - key: BLOB_READ_WRITE_TOKEN
+        sync: false
+      - key: ADMIN_PASSWORD
+        sync: false
