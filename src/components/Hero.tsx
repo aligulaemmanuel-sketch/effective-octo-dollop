@@ -79,7 +79,7 @@ export default function Hero() {
             <motion.div whileHover={{y:-3}} whileTap={{scale:.98}}>
               <Link href="#certification" className="block rounded-2xl border border-[#65dbea]/50 bg-white/[.08] px-6 py-4 font-bold text-white transition-colors hover:border-[#65dbea] hover:bg-[#65dbea]/15">View certification</Link>
             </motion.div>
-            <a href="/images/Emmanuel_Asuva_Professional_CV.pdf" download="Emmanuel_Asuva_Professional_CV.pdf" target="_blank" rel="noopener" className="block rounded-2xl border border-white/25 bg-white/[.05] px-6 py-4 font-bold text-white transition-colors hover:border-[#d7ff64] hover:text-[#d7ff64]">Download CV</a>
+            <a href="/images/Emmanuel_Asuva_Professional_CV.pdf" download="Emmanuel_Asuva_Professional_CV.pdf" className="block rounded-2xl border border-white/25 bg-white/[.05] px-6 py-4 font-bold text-white transition-colors hover:border-[#d7ff64] hover:text-[#d7ff64]">Download CV</a>
             <Link href="#contact" className="block rounded-2xl border border-white/25 bg-white/[.05] px-6 py-4 font-bold text-white transition-colors hover:border-[#65dbea] hover:text-[#65dbea]">Start a conversation</Link>
           </div>
           <SocialLinks className="mt-7" />

@@ -26,7 +26,7 @@ export default function CVPage() {
           <div className="glass-card rounded-[22px] p-7"><h2 className="text-xl font-bold">Certification</h2><p className="mt-4 leading-7 text-[#b6c8d0]">AWS Certified Cloud Practitioner. Cloud concepts, security, pricing and architecture fundamentals.</p></div>
         </section>
         <div className="mt-8 flex flex-wrap gap-3">
-          <a href="/images/Emmanuel_Asuva_Professional_CV.pdf" download="Emmanuel_Asuva_Professional_CV.pdf" target="_blank" rel="noopener" className="rounded-full bg-[#d7ff64] px-6 py-4 font-bold text-[#07111f]">Download CV</a>
+          <a href="/images/Emmanuel_Asuva_Professional_CV.pdf" download="Emmanuel_Asuva_Professional_CV.pdf" className="rounded-full bg-[#d7ff64] px-6 py-4 font-bold text-[#07111f]">Download CV</a>
           <Link href="/#projects" className="rounded-full border border-[#65dbea]/40 px-6 py-4 font-bold text-[#65dbea]">View projects</Link>
         </div>
       </div>
