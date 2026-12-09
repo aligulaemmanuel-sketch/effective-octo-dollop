@@ -31,11 +31,13 @@ export default function Gallery() {
 
   useEffect(() => {
     fetch("/api/progress", { cache: "no-store" })
-      .then(response => response.ok ? response.json() : null)
-      .then(data => {
-        if (data) setItems(data.items || []);
+      .then(async response => {
+        const data = await response.json();
+        if (!response.ok) throw new Error(data.error || "Unable to load the public gallery.");
+        return data;
       })
-      .catch(() => setConfigured(false));
+      .then(data => setItems(data.items || []))
+      .catch((error: Error) => setStatus(error.message));
     fetch("/api/auth")
       .then(response => response.json())
       .then(data => {
@@ -131,7 +133,7 @@ export default function Gallery() {
           {owner ? (
             <button onClick={logout} className="glass-card inline-flex shrink-0 items-center justify-center gap-2 rounded-full px-5 py-3 text-sm font-bold text-[var(--text-primary)]"><LogOut size={16}/> Owner logout</button>
           ) : (
-            <button onClick={() => configured ? setShowLogin(true) : setStatus("Set ADMIN_PASSWORD and BLOB_READ_WRITE_TOKEN on the deployment first.")} className="glass-card inline-flex shrink-0 items-center justify-center gap-2 rounded-full px-5 py-3 text-sm font-bold text-[var(--text-primary)]"><LockKeyhole size={16}/> Owner access</button>
+            <button onClick={() => configured ? setShowLogin(true) : setStatus("Set ADMIN_PASSWORD and Supabase server environment variables on the deployment first.")} className="glass-card inline-flex shrink-0 items-center justify-center gap-2 rounded-full px-5 py-3 text-sm font-bold text-[var(--text-primary)]"><LockKeyhole size={16}/> Owner access</button>
           )}
         </div>
 

@@ -4,11 +4,11 @@ This is Emmanuel Asuva's Next.js portfolio.
 
 The `/gallery` page is public for everyone. Upload and deletion controls are protected by a server-side owner session.
 
-Create a Vercel Blob store and configure these environment variables:
+Gallery media is stored in a public Supabase Storage bucket. Gallery metadata and contact enquiries are stored in Supabase Postgres. The Supabase service-role key is used only by server routes and must never be exposed to the browser.
 
-- `BLOB_READ_WRITE_TOKEN`
-- `ADMIN_PASSWORD` — choose a long private owner password
-- `MEDIA_ADMIN_SECRET` — optional separate signing secret
+1. Create a public Storage bucket named `portfolio-gallery` (or set `SUPABASE_STORAGE_BUCKET` to the name of your existing public bucket).
+2. Run `supabase/migrations/20261205_portfolio_tables.sql` in the Supabase SQL Editor.
+3. Configure `SUPABASE_URL`, `SUPABASE_SERVICE_ROLE_KEY`, `SUPABASE_STORAGE_BUCKET`, and `ADMIN_PASSWORD` in the server environment. `MEDIA_ADMIN_SECRET` is optional.
 
 Copy `.env.example` to `.env.local` for local development, then run:
 
@@ -16,19 +16,17 @@ Copy `.env.example` to `.env.local` for local development, then run:
 npm run dev
 ```
 
-On Vercel, add the same variables in **Project Settings → Environment Variables**, then redeploy.
-
 ## Deploy on Render
 
 This app must run as a **Node web service** because it uses Next.js route handlers and server-rendered pages.
 
 1. Push this project directory to a GitHub repository.
 2. In Render, choose **New → Blueprint** and connect that repository. Render reads `render.yaml`.
-3. During Blueprint setup, provide `BLOB_READ_WRITE_TOKEN` and a strong `ADMIN_PASSWORD` in Render's secret prompts. Never commit either value.
+3. During Blueprint setup, provide `SUPABASE_URL`, `SUPABASE_SERVICE_ROLE_KEY`, and a strong `ADMIN_PASSWORD` in Render's secret prompts. Never commit secret values. If your bucket is not named `portfolio-gallery`, update `SUPABASE_STORAGE_BUCKET`.
 4. Confirm the service URL is `https://emmanuel-asuva-portfolio.onrender.com`. If Render assigns a different URL, update `NEXT_PUBLIC_SITE_URL` in the service environment and redeploy.
-5. Optionally add `CONTACT_FORM_ENDPOINT` and `NEXT_PUBLIC_GOOGLE_ANALYTICS_ID` in the Render environment if external form delivery or Google Analytics is configured.
+5. Optionally add `NEXT_PUBLIC_GOOGLE_ANALYTICS_ID` in the Render environment if Google Analytics is configured.
 
-The Blueprint uses Render's free web-service plan. Free instances may spin down after inactivity, so the first request can take longer. The gallery still requires a Vercel Blob token; uploads will not work until that secret is configured.
+The Blueprint uses Render's free web-service plan. Free instances may spin down after inactivity, so the first request can take longer. Uploaded media persists in Supabase Storage, not on the Render instance.
 
 ## Getting Started
 
@@ -48,7 +46,7 @@ Open [http://localhost:3000](http://localhost:3000) with your browser to see the
 
 You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load Geist.
 
 ## Learn More
 

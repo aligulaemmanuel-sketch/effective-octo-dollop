@@ -9,11 +9,11 @@ export default function ArchitectureChangelog() {
             <p className="text-xs font-bold uppercase tracking-[.16em] text-[#48adb9]">Architecture showcase</p>
             <h2 className="mt-3 text-3xl font-bold">Portfolio system</h2>
             <div className="mt-7 grid grid-cols-3 gap-3 text-center text-xs font-bold">
-              {["Next.js UI", "Server routes", "Vercel Blob"].map((item) => (
+              {["Next.js UI", "Server routes", "Supabase"].map((item) => (
                 <div key={item} className="rounded-xl border border-[var(--line)] px-3 py-5">{item}</div>
               ))}
             </div>
-            <p className="mt-5 leading-7 text-[#687386]">A server-rendered Next.js application with typed components, route handlers, secure owner authentication for the media gallery and external Vercel Blob storage.</p>
+            <p className="mt-5 leading-7 text-[#687386]">A server-rendered Next.js application with typed components, route handlers, secure owner authentication, Supabase Storage for public media, and a private database for gallery metadata and contact enquiries.</p>
           </Reveal>
           <Reveal delay={0.08} className="glass-card elevation-2 rounded-[24px] p-7">
             <p className="text-xs font-bold uppercase tracking-[.16em] text-[#48adb9]">Project changelog</p>

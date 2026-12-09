@@ -12,7 +12,11 @@ services:
         value: 22.16.0
       - key: NEXT_PUBLIC_SITE_URL
         value: https://emmanuel-asuva-portfolio.onrender.com
-      - key: BLOB_READ_WRITE_TOKEN
+      - key: SUPABASE_URL
         sync: false
+      - key: SUPABASE_SERVICE_ROLE_KEY
+        sync: false
+      - key: SUPABASE_STORAGE_BUCKET
+        value: portfolio-gallery
       - key: ADMIN_PASSWORD
         sync: false
