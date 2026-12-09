@@ -15,7 +15,7 @@ export default function AudiencePaths() {
             <h3 className="mt-3 text-2xl font-bold">Looking for a software developer?</h3>
             <p className="mt-4 leading-7 text-[#687386]">Review technical skills, AWS certification, working projects and my engineering approach.</p>
             <div className="mt-6 flex flex-wrap gap-3">
-              <a href="/images/Emmanuel-Asuva-CV.pdf" download="Emmanuel-Asuva-CV.pdf" target="_blank" rel="noopener" className="rounded-full bg-[#087b8c] px-5 py-3 text-sm font-bold text-white">Download CV</a>
+              <a href="/images/Emmanuel_Asuva_Professional_CV.pdf" download="Emmanuel_Asuva_Professional_CV.pdf" target="_blank" rel="noopener" className="rounded-full bg-[#087b8c] px-5 py-3 text-sm font-bold text-white">Download CV</a>
               <Link href="/#projects" className="rounded-full border border-[var(--line)] px-5 py-3 text-sm font-bold">Review projects</Link>
             </div>
           </Reveal>
