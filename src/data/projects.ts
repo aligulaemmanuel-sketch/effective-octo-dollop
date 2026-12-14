@@ -16,8 +16,9 @@ export const projects = [
     description: "A public emergency response platform for SOS requests, nearby services, first-aid guidance and role-based dispatch operations.",
     problem: "Help residents quickly request emergency support, find verified responders and access safety guidance while help is on the way.",
     technologies: ["React", "TypeScript", "Vite", "Express", "Prisma", "PostgreSQL"],
-    image: "/images/ResQ%20Kenya%20_%20Emergency%20Ready%20%28localhost_5173%29%20-%20EMMANUEL%20ASUVA%20-%20Visual%20Studio%20Code%2014_12_2026%2012_40_09.png",
-    url: "https://resq-kenya.onrender.com/"
+    image: "/images/resq-kenya-dashboard.png",
+    url: "https://resq-kenya.onrender.com/",
+    caseStudy: "/projects/resq"
   },
   {
     title: "Maradona Barber Shop",
