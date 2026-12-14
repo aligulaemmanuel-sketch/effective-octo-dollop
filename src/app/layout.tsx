@@ -24,7 +24,10 @@ export const metadata: Metadata = {
     description: "Web experiences, AWS cloud systems and visual stories for Kenyan businesses.",
     type: "website",
     locale: "en_KE",
-  }
+  },
+  verification: {
+    google: "bt5OLEiJ6mQD-GP0hQq7e-6UW011QO-X9r-4HyK33Fw",
+  },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
@@ -36,7 +39,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       suppressHydrationWarning
     >
       <head>
-        <script dangerouslySetInnerHTML={{__html: `(function(){try{var t=localStorage.getItem("theme");document.documentElement.classList.toggle("dark",t?t==="dark":true)}catch(e){document.documentElement.classList.add("dark")}})()`}} />
+        <script dangerouslySetInnerHTML={{__html: `(function(){try{var t=localStorage.getItem("theme");document.documentElement.classList.toggle("dark",t?t=== "dark":true)}catch(e){document.documentElement.classList.add("dark")}})()`}} />
       </head>
       <body className="min-h-full flex flex-col">{children}<Analytics/><SpeedInsights/><GoogleAnalytics/></body>
     </html>
