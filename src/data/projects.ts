@@ -5,7 +5,7 @@ export const projects = [
     description: "A secure group-finance platform for savings, member management, loans, reports and functional M-Pesa Daraja contributions.",
     problem: "Help individuals and savings groups keep financial records, group workflows and reporting in one tenant-scoped system.",
     technologies: ["Next.js", "TypeScript", "NestJS", "PostgreSQL", "Prisma", "M-Pesa Daraja"],
-    image: "/images/wealth%20sketch.png",
+    image: "/images/maliwise-dashboard.png",
     url: "https://maliwise-web.onrender.com/",
     caseStudy: "/projects/maliwise",
     flagship: true
@@ -26,7 +26,7 @@ export const projects = [
     description: "A conversion-focused barber shop website with a strong visual identity and direct WhatsApp booking.",
     problem: "Help a local barber brand present services clearly and make enquiries easy.",
     technologies: ["HTML", "CSS", "JavaScript"],
-    image: "/images/maradona%20berber%20shop.png",
+    image: "/images/maradona-barber-shop.png",
     url: "https://maradona-berber-shop.vercel.app/"
   },
   {

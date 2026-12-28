@@ -38,7 +38,7 @@ export default function ResqCaseStudy() {
 
       <section className="theme-section py-20">
         <div className="mx-auto grid max-w-6xl items-start gap-10 px-5 lg:grid-cols-[1.15fr_.85fr]">
-          <Image src="/images/resq-kenya-dashboard.png" alt="ResQ Kenya emergency dashboard" width={1200} height={700} priority className="h-auto w-full rounded-[8px] border border-[var(--line)] object-cover shadow-[0_20px_60px_rgba(15,35,56,.12)]" />
+          <Image src="/images/resq-kenya-dashboard.png" alt="ResQ Kenya emergency support homepage with a prominent SOS request button" width={1200} height={700} priority className="h-auto w-full rounded-[8px] border border-[var(--line)] object-cover shadow-[0_20px_60px_rgba(15,35,56,.12)]" />
           <div>
             <p className="text-xs font-bold uppercase tracking-[.16em] text-[#48adb9]">Project overview</p>
             <h2 className="mt-3 text-3xl font-bold">Clear emergency actions for stressful moments.</h2>
