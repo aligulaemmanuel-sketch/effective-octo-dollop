@@ -44,7 +44,16 @@ export default function MaliwiseCaseStudy() {
       </section>
       <section className="theme-section py-24">
         <div className="mx-auto grid max-w-6xl items-start gap-10 px-5 lg:grid-cols-[1.1fr_.9fr]">
-          <Image src="/images/maliwise-dashboard.png" alt="Maliwise group finance dashboard" width={1200} height={800} priority className="h-auto w-full rounded-[24px] border border-[var(--line)] object-cover shadow-[0_20px_60px_rgba(15,35,56,.12)]"/>
+          <div className="grid gap-5">
+            <figure>
+              <Image src="/images/maliwise-dashboard.png" alt="Maliwise group finance dashboard in dark theme" width={1200} height={800} priority className="h-auto w-full rounded-[24px] border border-[var(--line)] object-cover shadow-[0_20px_60px_rgba(15,35,56,.12)]"/>
+              <figcaption className="mt-2 text-sm text-[#687386]">Group finance dashboard in dark theme.</figcaption>
+            </figure>
+            <figure>
+              <Image src="/images/maliwise-dashboard-light.png" alt="Maliwise group finance dashboard in light theme" width={1200} height={800} className="h-auto w-full rounded-[24px] border border-[var(--line)] object-cover shadow-[0_20px_60px_rgba(15,35,56,.12)]"/>
+              <figcaption className="mt-2 text-sm text-[#687386]">The same workspace in light theme.</figcaption>
+            </figure>
+          </div>
           <div>
             <p className="text-xs font-bold uppercase tracking-[.16em] text-[#48adb9]">Problem</p>
             <h2 className="mt-3 text-3xl font-bold">Savings groups need accountable digital records.</h2>

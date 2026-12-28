@@ -35,7 +35,7 @@ export const projects = [
     description: "A polished salon website designed to showcase services and turn visitors into clients.",
     problem: "Give a salon a professional, responsive online presence.",
     technologies: ["HTML", "CSS", "Responsive UI"],
-    image: "/images/kuhis-parlour.png",
+    image: "/images/kuhis-parlour-showcase.png",
     url: "https://solon-project.vercel.app"
   },
   {
@@ -53,7 +53,7 @@ export const projects = [
     description: "An interactive quote generator with a focused and responsive experience.",
     problem: "Create a simple interface for discovering and sharing useful quotes.",
     technologies: ["JavaScript", "HTML", "CSS"],
-    image: "/images/quote-generator-screenshot.png",
+    image: "/images/quote-generator-preview.png",
     url: "https://quote-generator-2h4odeukr-jenga5.vercel.app/"
   }
 ];
