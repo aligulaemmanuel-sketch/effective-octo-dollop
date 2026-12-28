@@ -3,6 +3,14 @@ import Footer from "@/components/Footer";
 import DigitalLab from "@/components/DigitalLab";
 import InteractiveTerminal from "@/components/InteractiveTerminal";
 import ArchitectureChangelog from "@/components/ArchitectureChangelog";
+import { createPageMetadata } from "@/lib/seo";
+
+export const metadata = createPageMetadata({
+  title: "Developer Lab and Technical Demonstrations",
+  description:
+    "Explore interactive software demos, architecture notes and technical experiments by Emmanuel Asuva.",
+  path: "/lab",
+});
 
 export default function LabPage() {
   return (

@@ -2,6 +2,14 @@ import Link from "next/link";
 import Image from "next/image";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import { createPageMetadata } from "@/lib/seo";
+
+export const metadata = createPageMetadata({
+  title: "Maliwise Group Finance Platform",
+  description:
+    "Maliwise is a secure group-finance platform for savings, contributions and loans, built with auditable financial records.",
+  path: "/projects/maliwise",
+});
 
 const features = [
   "Personal and group savings workspaces",

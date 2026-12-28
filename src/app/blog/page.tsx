@@ -1,6 +1,14 @@
 import Link from "next/link";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import { createPageMetadata } from "@/lib/seo";
+
+export const metadata = createPageMetadata({
+  title: "Developer Articles and Guides",
+  description:
+    "Practical articles on choosing a website stack, planning cloud deployments and documenting software projects.",
+  path: "/blog",
+});
 
 const articles = [
   { title: "How to choose a website stack", summary: "A practical framework for choosing frontend, backend and hosting based on the actual business need." },

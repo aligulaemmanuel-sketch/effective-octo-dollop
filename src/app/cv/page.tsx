@@ -1,8 +1,14 @@
-"use client";
-
 import Link from "next/link";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import { createPageMetadata } from "@/lib/seo";
+
+export const metadata = createPageMetadata({
+  title: "Emmanuel Asuva CV",
+  description:
+    "View the CV of Emmanuel Asuva, a software developer and AWS Certified Cloud Practitioner in Kenya.",
+  path: "/cv",
+});
 
 export default function CVPage() {
   return (

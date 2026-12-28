@@ -1,19 +1,15 @@
-import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import Footer from "@/components/Footer";
 import Navbar from "@/components/Navbar";
+import { createPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "ResQ Kenya | Emergency Response Project",
-  description: "ResQ Kenya is an emergency response platform for SOS requests, nearby services, first-aid guidance and role-based dispatch operations.",
-  openGraph: {
-    title: "ResQ Kenya | Emergency Response Platform",
-    description: "SOS requests, nearby responders, first-aid guides and dispatch operations built by Emmanuel Asuva.",
-    type: "website",
-    images: ["/images/resq-kenya-dashboard.png"],
-  },
-};
+export const metadata = createPageMetadata({
+  title: "ResQ Kenya Emergency Response Platform",
+  description:
+    "ResQ Kenya is an emergency response platform for SOS requests, nearby services, first-aid guidance and dispatch operations.",
+  path: "/projects/resq",
+});
 
 const features = [
   "SOS emergency request flow",
