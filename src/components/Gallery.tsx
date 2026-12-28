@@ -2,6 +2,7 @@
 
 import Image from "next/image";
 import Reveal from "@/components/Reveal";
+import { photography } from "@/data/photography";
 import { useEffect, useRef, useState } from "react";
 import { ImagePlus, LockKeyhole, LogOut, Trash2, UploadCloud, Video } from "lucide-react";
 
@@ -136,6 +137,21 @@ export default function Gallery() {
             <button onClick={() => configured ? setShowLogin(true) : setStatus("Set ADMIN_PASSWORD and Supabase server environment variables on the deployment first.")} className="glass-card inline-flex shrink-0 items-center justify-center gap-2 rounded-full px-5 py-3 text-sm font-bold text-[var(--text-primary)]"><LockKeyhole size={16}/> Owner access</button>
           )}
         </div>
+
+        <section className="mt-12" aria-labelledby="photography-heading">
+          <p className="text-xs font-bold uppercase tracking-[.16em] text-[#687386] dark:text-[#afbdc5]">Photography &amp; production</p>
+          <h2 id="photography-heading" className="mt-2 text-3xl font-bold">Selected moments and behind-the-scenes work</h2>
+          <div className="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+            {photography.map(photo => (
+              <figure key={photo.src} className="glass-card overflow-hidden rounded-[20px]">
+                <div className="relative aspect-[4/5]">
+                  <Image src={photo.src} alt={photo.alt} fill sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" className="object-cover"/>
+                </div>
+                <figcaption className="p-4 text-sm font-bold">{photo.caption}</figcaption>
+              </figure>
+            ))}
+          </div>
+        </section>
 
         {showLogin && (
           <form onSubmit={login} className="glass-card mt-7 flex flex-col gap-3 rounded-2xl p-4 sm:flex-row sm:items-center">

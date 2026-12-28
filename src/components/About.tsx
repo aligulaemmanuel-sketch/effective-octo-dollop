@@ -6,7 +6,7 @@ export default function About() {
     <>
       <section id="certification" className="glass-cert border-y py-20">
         <div className="mx-auto grid max-w-6xl items-center gap-10 px-5 md:grid-cols-[1.1fr_.9fr]">
-          <Reveal><Image src="/images/certificate.jpg" alt="AWS Certified Cloud Practitioner certificate" width={900} height={650} className="w-full rounded-2xl bg-white object-contain p-3"/></Reveal>
+          <Reveal><Image src="/images/aws-cloud-practitioner-certificate.jpg" alt="AWS Certified Cloud Practitioner certificate" width={900} height={650} className="h-auto w-full rounded-2xl bg-white object-contain p-3"/></Reveal>
           <Reveal delay={.12}>
             <p className="text-xs font-bold uppercase tracking-[.18em] text-[#65dbea]">Featured Credential</p>
             <h2 className="mt-3 text-4xl font-extrabold tracking-tight">AWS Certified Cloud Practitioner</h2>
@@ -21,7 +21,7 @@ export default function About() {
       </section>
       <section id="mission" className="theme-section py-24">
         <div className="mx-auto grid max-w-6xl items-center gap-14 px-5 md:grid-cols-2">
-          <Reveal><Image src="/images/camera-operator.jpg" alt="Emmanuel filming with a professional camera" width={800} height={900} className="h-[560px] w-full rounded-[22px] object-cover"/></Reveal>
+          <Reveal><Image src="/images/emmanuel-camera-operator-1.jpg" alt="Emmanuel operating a professional video camera" width={800} height={900} className="h-[560px] w-full rounded-[22px] bg-[#07111f] object-contain"/></Reveal>
           <Reveal delay={.12}>
             <p className="text-xs font-bold uppercase tracking-[.18em] text-[#687386]">01 / About me</p>
             <h2 className="mt-3 text-5xl font-bold leading-tight tracking-tight">Technology meets <span className="text-[#48adb9]">visual storytelling.</span></h2>

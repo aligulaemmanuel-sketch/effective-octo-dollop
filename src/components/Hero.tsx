@@ -12,21 +12,18 @@ const hackathonAwards = [
     title: "Best Design",
     alt: "Best Design hackathon badge",
     href: "https://di1earning022025prod.s3.amazonaws.com/static/badges/TBL_Badge_Hackathon/badge_picture/best_design.png",
-    image: "/images/awards/best-design.png",
   },
   {
     category: "Creativity",
     title: "Most Creative",
     alt: "Most Creative hackathon badge",
     href: "https://di1earning022025prod.s3.amazonaws.com/static/badges/TBL_Badge_Hackathon/badge_picture/most_creative.png",
-    image: "/images/awards/most-creative.png",
   },
   {
     category: "Winner",
     title: "Hackathon 2026",
     alt: "Hackathon Winner 2026 badge",
     href: "https://di1earning022025prod.s3.amazonaws.com/static/badges/TBL_Badge_Hackathon/badge_picture/Gemini_Generated_Image_a89pkua89pkua89p-removebg.png",
-    image: "/images/awards/hackathon-winner-2026.png",
   },
 ];
 
@@ -55,7 +52,7 @@ export default function Hero() {
           </div>
           <div className="mt-5 flex flex-wrap gap-3 text-xs">
             <Link href="#certification" className="flex items-center gap-3 rounded-xl border border-white/15 bg-white/5 p-2 pr-4">
-              <Image src="/images/aws-certificate.png" alt="AWS Certified Cloud Practitioner" width={48} height={48}/>
+              <Image src="/images/aws-certified-cloud-practitioner.png" alt="AWS Certified Cloud Practitioner badge" width={48} height={48} className="size-12 shrink-0 rounded-lg bg-white object-contain p-1"/>
               <span><small className="block uppercase tracking-widest text-[#65dbea]">Certified</small><strong>AWS Cloud Practitioner</strong></span>
             </Link>
             {hackathonAwards.map((award) => (
@@ -67,7 +64,7 @@ export default function Hero() {
                 aria-label={`View ${award.alt}`}
                 className="flex items-center gap-3 rounded-xl border border-white/15 bg-white/5 p-2 pr-4"
               >
-                <Image src={award.image} alt={award.alt} width={64} height={64} sizes="64px" className="size-16 shrink-0 rounded-lg bg-white/10 object-contain p-1" />
+                <Image src={award.href} alt={award.alt} width={64} height={64} sizes="64px" unoptimized className="size-16 shrink-0 rounded-lg bg-white/10 object-contain p-1" />
                 <span><small className="block uppercase tracking-widest text-[#65dbea]">{award.category}</small><strong>{award.title}</strong></span>
               </a>
             ))}
@@ -86,7 +83,7 @@ export default function Hero() {
         </motion.div>
         <motion.div initial={{opacity: 0, x: 30}} animate={{opacity: 1, x: 0}} transition={{duration: .8, delay: .15}} className="hero-portrait-frame relative order-first md:order-none">
           <motion.div animate={{y:[0,-8,0], rotate:[1,2,1]}} transition={{duration:5, repeat:Infinity, ease:"easeInOut"}} className="hero-portrait-card">
-            <Image src="/images/portrait-formal-orange.jpg" alt="Emmanuel Asuva in a formal portrait" width={700} height={900} priority className="mx-auto max-h-[520px] w-full object-cover"/>
+            <Image src="/images/emmanuel-asuva-portrait.webp" alt="Emmanuel Asuva wearing a dark suit and tie for a portrait" width={700} height={900} priority className="mx-auto max-h-[520px] w-full object-cover"/>
           </motion.div>
         </motion.div>
       </div>

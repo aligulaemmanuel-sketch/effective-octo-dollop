@@ -12,7 +12,7 @@ export default function Navbar() {
     <header className="glass-navbar elevation-2 fixed left-3 right-3 top-3 z-50 rounded-2xl border backdrop-blur-xl md:left-6 md:right-6">
       <nav className="mx-auto flex h-16 max-w-6xl items-center justify-between px-4 text-white sm:px-5">
         <Link href="/" className="flex items-center gap-3" aria-label="Emmanuel Asuva home">
-          <Image src="/images/logo.png" alt="" width={48} height={48} priority className="size-12 object-contain drop-shadow-[0_0_12px_rgba(101,219,234,.22)]"/>
+          <Image src="/images/emmanuel-asuva-logo.png" alt="" width={48} height={48} priority className="size-12 rounded-lg object-contain"/>
           <span className="brand-title leading-tight"><strong className="block text-sm font-extrabold tracking-wide">Emmanuel</strong><small className="block text-[9px] uppercase tracking-[.28em] text-[#65dbea]">Asuva</small></span>
         </Link>
         <div className="flex items-center gap-2">
